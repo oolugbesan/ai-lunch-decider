@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Should I Eat?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>What Should I Eat? - For Michael 🍽️ 🩷</h1>
+    <p class="subtitle">Type what's in your fridge or nearby, and I'll decide for you.</p>
+
+    <textarea id="ingredients" placeholder="e.g. chicken, rice, soy sauce, broccoli, leftover pasta, that random can of beans..."></textarea>
+
+    <div class="buttons">
+      <button id="suggest-btn" onclick="getSuggestion(false)">What Should I Eat?</button>
+      <button id="surprise-btn" onclick="getSuggestion(true)">Surprise Me! 🎲</button>
+    </div>
+
+    <div id="loading" class="loading hidden">Thinking about your lunch...</div>
+
+    <div id="result" class="result hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
