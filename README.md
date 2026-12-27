@@ -2,8 +2,6 @@
 
 Staring into the fridge completely unable to decide what to eat? This is a full-stack web application that takes whatever ingredients you have on hand and uses Google's Gemini 2.5 Flash model to make the executive lunch decision for you!
 
-This project was initially made as a gift for my boyfriend.
-
 ## Features
 - **Custom AI Persona**: Powered by a system prompt that turns Gemini into an enthusiastic, opinionated, and highly decisive lunch advisor.
 - **Surprise Me Mode**: Adds a wildcard restriction choosing a random global cuisine to challenge your cooking skills.
