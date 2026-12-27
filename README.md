@@ -21,8 +21,8 @@ To run this project locally on your machine, follow these steps:
 ### 1. Clone the Repository
 Clone this repository to your local machine:
 ```bash
-git clone https://github.com/your-username/lunch-decider.git
-cd lunch-decider
+git clone https://github.com/oolugbesan/ai-lunch-decider.git
+cd ai-lunch-decider
 ```
 
 ### 2. Install Dependencies
